@@ -1,0 +1,23 @@
+﻿<Window x:Class="GISDesktopApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="GIS Desktop Processor" Height="550" Width="850">
+    <Grid>
+        <Grid Height="50" VerticalAlignment="Top" Background="#3B82F6">
+            <TextBlock Text="Project FALCON - GIS Desktop App" 
+                       Foreground="White" 
+                       FontSize="20" 
+                       FontWeight="Bold" 
+                       Margin="20,0,0,0"
+                       VerticalAlignment="Center"/>
+        </Grid>
+
+        <Border Margin="0,50,0,30">
+            <ContentControl Name="MainContentArea"/>
+        </Border>
+
+        <StatusBar VerticalAlignment="Bottom" Height="30">
+            <TextBlock Name="StatusText" Text="Ready for video upload."/>
+        </StatusBar>
+    </Grid>
+</Window>

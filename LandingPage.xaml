@@ -1,0 +1,42 @@
+﻿<Window x:Class="GISDesktopApp.LandingPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Project FALCON: Welcome" 
+        Height="450" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#F8F8F8">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+
+            <TextBlock Text="Welcome to Project FALCON" 
+                       FontSize="36" 
+                       FontWeight="ExtraBold" 
+                       Foreground="#1A237E" 
+                       Margin="0,0,0,10" 
+                       HorizontalAlignment="Center"/>
+
+            <TextBlock Text="GIS Desktop Processor for 3D Modeling" 
+                       FontSize="18" 
+                       Foreground="#3949AB" 
+                       Margin="0,0,0,40" 
+                       HorizontalAlignment="Center"/>
+
+            <Button Content="Start Video Processing" 
+                    Width="250" Height="55" 
+                    FontSize="20" 
+                    Background="#4CAF50" 
+                    Foreground="White"
+                    BorderThickness="0"
+                    Click="StartProcessing_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+        </StackPanel>
+    </Grid>
+</Window>

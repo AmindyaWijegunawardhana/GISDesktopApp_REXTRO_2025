@@ -1,0 +1,39 @@
+﻿<UserControl x:Class="GISDesktopApp.Views.InputView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="400" d:DesignWidth="600">
+    <StackPanel Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+        <TextBlock Text="Upload Video for 3D/GIS Processing" 
+                   FontSize="24" FontWeight="SemiBold" 
+                   Margin="0,0,0,20" HorizontalAlignment="Center"/>
+
+        <Border BorderBrush="#CCCCCC" BorderThickness="2" CornerRadius="8" 
+                Width="500" Height="250" Background="#F8F8F8"
+                AllowDrop="True" Drop="VideoDrop_Drop" DragOver="VideoDrop_DragOver">
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="📁" FontSize="50" HorizontalAlignment="Center" Foreground="#999999"/>
+                <TextBlock Text="Drag &amp; Drop Video Here" 
+                           FontSize="18" Foreground="#666666" 
+                           Margin="0,5,0,10" HorizontalAlignment="Center"/>
+                <TextBlock Name="FileNameText" 
+                           Text="No file selected." 
+                           Foreground="DarkRed" FontStyle="Italic" 
+                           HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+
+        <Button Content="Browse Files..." 
+                Width="150" Height="40" 
+                Margin="0,20,0,0" 
+                Click="BrowseButton_Click" 
+                Background="#3B82F6" 
+                Foreground="White" 
+                FontWeight="Bold"/>
+
+    </StackPanel>
+</UserControl>
